@@ -22,6 +22,7 @@ limitations visible.
 </p>
 
 <p>
+<a href="https://www.pram-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square" alt="Portfolio: pram-portfolio.com" /></a>
 <a href="https://www.linkedin.com/in/iputupramanaputra/">
   <img
     src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"
